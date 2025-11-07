@@ -102,7 +102,7 @@ Esta parte del codigo usa la funcion anonima mapea todo los datos previamente as
 Para el denominador:val denominador = math.sqrt(datos.map(x => math.pow(x._2 - mediaX, 2)).sum) *
   math.sqrt(datos.map(x => math.pow(x._3 - mediaY, 2)).sum)
 
-Hay una raiz general de ahi mapea todos los datos de ahi para x va escoger los datos de la columna dos los resta con la media y lo eleva para dos despues suma todo lo mismo para la otra raiz se fija en la columna 3 resta con la media lo eleva para dos y despues suma  despue se multiplican ambas raices y se divide numerador con denominador
+Hay una raiz de ahi mapea todos los datos de ahi para x va escoger los datos de la columna dos los resta con la media y lo eleva para dos despues suma todo lo mismo para la otra raiz se fija en la columna 3 resta con la media lo eleva para dos y despues suma  despue se multiplican ambas raices y se divide numerador con denominador
 
 4. ¿Qué valor de coeficiente de correlación esperaría obtener si sus datos mostraran que en los días con mayor tiempo de traslado, llega menos cansado a la universidad? ¿Qué factores podrían explicar ese comportamiento inusual?
 En ese caso esperaría obtener un coeficiente de correlación negativo, específicamente cercano a -1.0 si la relación inversa fuera perfecta.
