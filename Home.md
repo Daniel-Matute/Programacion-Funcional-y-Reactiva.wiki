@@ -1,0 +1,113 @@
+
+# Taller Grupal  1
+## Estructuras de datos (Tuplas, Listas)
+
+**Semana**: 4
+
+**Objetivos**:
+
+- Realizar operaciones con estructuras de datos (tuplas, listas).
+
+### Descripción:
+
+Formará grupos, por afinidad, de 4 integrantes. Cada grupo debe designar a un integrante como su líder que será el encargado de: organizar el grupo garantizando el trabajo de los demás integrantes, será el único que podrá plantear preguntas al tutor y sobre todo debe garantizar que todos comprenden el problema y la solución. Si el grupo lo considera necesario podrán cambiar de líder cuantas veces lo crean necesario.
+
+### Problema
+
+Elabore un programa en Scala que a través de los principios de programación funcional resuelva el siguiente problema.
+
+Calcular el coeficiente de correlación de Pearson para establecer si existe una relación entre el tiempo de traslado a la universidad y el nivel de cansancio al llegar a clases.
+
+### Instrucciones para recopilar sus datos
+
+Cada estudiante debe **registrar sus propios datos de los 5 días de esta semana (lunes a viernes)** considerando:
+- **Variable X**: Tiempo de traslado desde su casa hasta la universidad en minutos (incluye tiempo de espera del bus, caminata, etc.)
+- **Variable Y**: Autoevaluación de su nivel de cansancio al llegar a la universidad en una escala del 1 al 10, donde:
+  - 1-2: Sin cansancio (llega con mucha energía)
+  - 3-4: Cansancio leve (llega tranquilo)
+  - 5-6: Cansancio moderado (llega algo agotado)
+  - 7-8: Cansancio considerable (llega muy cansado)
+  - 9-10: Cansancio extremo (llega exhausto)
+
+**Ejemplo de datos personales** (estos son solo de referencia, **usted debe usar SUS propios datos**):
+
+| Día      | Tiempo de traslado (min) | Nivel de cansancio |
+|----------|--------------------------|-------------------|
+| Lunes    | 45                       | 6                 |
+| Martes   | 30                       | 4                 |
+| Miércoles| 50                       | 7                 |
+| Jueves   | 35                       | 5                 |
+| Viernes  | 60                       | 8                 |
+
+> Defina una lista de tuplas con sus datos personales para la colección de datos.
+
+### Fórmulas
+
+1. **Fórmula general del coeficiente de correlación de Pearson**:
+
+$$
+r = \frac{\sum_{i=1}^{n} (x_i - \overline{x})(y_i - \overline{y})}{\sqrt{\sum_{i=1}^{n} (x_i - \overline{x})^2} \sqrt{\sum_{i=1}^{n} (y_i - \overline{y})^2}}
+$$
+
+2. **Cálculo de la media de x e y**:
+   
+$$
+\overline{x} = \frac{\sum_{i=1}^{n} x_i}{n} \quad \text{y} \quad \overline{y} = \frac{\sum_{i=1}^{n} y_i}{n}
+$$
+
+**Donde**:
+- $n$ es el número total de observaciones (5 días en este caso)
+- $x_i$ representa el tiempo de traslado del día $i$
+- $y_i$ representa el nivel de cansancio del día $i$
+- $\overline{x}$ es la media del tiempo de traslado
+- $\overline{y}$ es la media del nivel de cansancio
+
+### Información para la interpretación de los resultados
+
+> El coeficiente de correlación de Pearson (r) es una medida estadística que indica la fuerza y la dirección de la relación lineal entre dos variables. Es útil para determinar si un cambio en una variable se asocia con un cambio en la otra y qué tan fuerte es esa relación. Los valores de r van de -1 a 1.
+
+#### Interpretación del coeficiente de correlación:
+
+| Valor de r | Interpretación |
+|------------|----------------|
+| **r = 1** | Correlación positiva perfecta: a mayor tiempo de traslado, mayor cansancio de forma proporcional |
+| **0.7 ≤ r < 1** | Correlación positiva fuerte: más tiempo de traslado está claramente asociado con mayor cansancio |
+| **0.4 ≤ r < 0.7** | Correlación positiva moderada: existe cierta relación entre más tiempo de traslado y más cansancio |
+| **0.1 ≤ r < 0.4** | Correlación positiva débil: la relación entre tiempo de traslado y cansancio es mínima |
+| **r = 0** | No hay correlación lineal: el tiempo de traslado no predice el nivel de cansancio |
+| **-0.4 < r ≤ -0.1** | Correlación negativa débil: más tiempo de traslado se asocia levemente con menos cansancio |
+| **-0.7 < r ≤ -0.4** | Correlación negativa moderada: existe relación inversa entre tiempo de traslado y cansancio |
+| **-1 < r ≤ -0.7** | Correlación negativa fuerte: más tiempo de traslado está claramente asociado con menor cansancio |
+| **r = -1** | Correlación negativa perfecta: a mayor tiempo de traslado, menor cansancio de forma proporcional |
+
+### Preguntas a resolver
+
+1. ¿El coeficiente de correlación obtenido con sus datos personales es positivo o negativo? ¿Qué significa esto sobre la relación entre su tiempo de traslado y su nivel de cansancio?
+
+2. Según el valor de $r$ que obtuvo, ¿qué tan fuerte es la relación entre su tiempo de traslado y su nivel de cansancio al llegar? ¿Esto coincide con lo que usted percibe en su experiencia diaria?
+
+3. Explique detalladamente lo que sucede en la línea de código donde se calcula el numerador y el denominador de la fórmula del coeficiente de correlación de Pearson. ¿Qué representa cada suma y cada operación?
+
+4. ¿Qué valor de coeficiente de correlación esperaría obtener si sus datos mostraran que en los días con mayor tiempo de traslado, llega menos cansado a la universidad? ¿Qué factores podrían explicar ese comportamiento inusual?
+
+5. **Pregunta de reflexión**: Basándose en su resultado, ¿considera que el tiempo de traslado es un factor significativo en su estado físico al iniciar clases? ¿Qué alternativas de movilidad podría considerar para mejorar su experiencia?
+
+---
+
+**Notas importantes:**
+- Este ejercicio le permitirá analizar cómo su movilidad diaria afecta su disposición para el aprendizaje.
+- Los datos deben ser honestos y registrados al momento de llegar a la universidad para mayor precisión.
+- Compare sus resultados con los de sus compañeros de grupo: ¿quién tiene el traslado más largo? ¿Quién llega más descansado?
+- **Hipótesis común**: Se espera generalmente una correlación positiva (mayor tiempo de traslado → mayor cansancio).
+- Considere factores como el medio de transporte utilizado (bus, caminata, bicicleta, automóvil) que pueden influir en los resultados.
+
+### Calificación:
+
+Para la calificación, se debe presentar el trabajo realizado a su tutor. Es necesario recalcar que la presentación se hace una única vez, no existe la posibilidad de presentaciones adicionales con correcciones. 
+
+Tal como se le explicó anteriormente, los talleres se calificarán de la siguiente manera:
+
+- 10 puntos si presenta en el horario de prácticas y experimentación.
+- 7 puntos si presenta en el horario de tutoría
+
+La hora máxima de presentación será las 08h20
