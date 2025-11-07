@@ -83,13 +83,35 @@ $$
 
 1. ¿El coeficiente de correlación obtenido con sus datos personales es positivo o negativo? ¿Qué significa esto sobre la relación entre su tiempo de traslado y su nivel de cansancio?
 
+El coeficiente de correlación obtenido con mis datos es positivo (r = 1.0000). Esto significa que existe una relación directa perfecta entre mi tiempo de traslado y mi nivel de cansancio. Cuando mi tiempo de traslado aumenta, mi nivel de cansancio también aumenta de manera proporcional y consistente.
+
 2. Según el valor de $r$ que obtuvo, ¿qué tan fuerte es la relación entre su tiempo de traslado y su nivel de cansancio al llegar? ¿Esto coincide con lo que usted percibe en su experiencia diaria?
+
+Obtuve una correlación positiva perfecta (r = 1.0000), que es la relación más fuerte posible. Esto coincide completamente con mi experiencia diaria, ya que he notado que:
+
+Los días que tengo traslados de 10 minutos (miércoles y jueves), llego con muy poco cansancio 
+
+Los días que tengo traslados de 20 minutos (lunes, martes y viernes), llego con cansancio leve 
 
 3. Explique detalladamente lo que sucede en la línea de código donde se calcula el numerador y el denominador de la fórmula del coeficiente de correlación de Pearson. ¿Qué representa cada suma y cada operación?
 
 4. ¿Qué valor de coeficiente de correlación esperaría obtener si sus datos mostraran que en los días con mayor tiempo de traslado, llega menos cansado a la universidad? ¿Qué factores podrían explicar ese comportamiento inusual?
 
 5. **Pregunta de reflexión**: Basándose en su resultado, ¿considera que el tiempo de traslado es un factor significativo en su estado físico al iniciar clases? ¿Qué alternativas de movilidad podría considerar para mejorar su experiencia?
+
+Sí, definitivamente el tiempo de traslado es un factor muy significativo en mi estado físico al iniciar clases. Mis datos muestran una relación perfecta donde el tiempo de traslado determina completamente mi nivel de cansancio.
+
+Alternativas que podría considerar:
+
+Intentar replicar los factores que hacen que mis traslados de miércoles y jueves sean más cortos en los otros días
+
+Buscar rutas alternativas que mantengan el tiempo en 10 minutos todos los días
+
+Si debo mantener los traslados de 20 minutos, incorporar técnicas de relajación durante el viaje
+
+Analizar si hay diferencias en el medio de transporte u hora de salida que expliquen por qué algunos días el traslado es más largo
+
+Considerar si pequeñas modificaciones en mi rutina matutina podrían reducir el cansancio incluso en días de traslado más largo
 
 ---
 
